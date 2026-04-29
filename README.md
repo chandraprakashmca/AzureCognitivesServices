@@ -1,0 +1,2 @@
+# AzureCognitivesServices
+Azure Cognitives Services
